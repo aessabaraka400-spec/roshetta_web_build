@@ -1,13 +1,13 @@
 {
-  "name": "روشيتة - المنظومة الصيدلانية الموحدة",
-  "short_name": "روشيتة",
-  "description": "نظام إدارة الصيدليات ونقاط البيع المتكامل - روشيتة",
+  "name": "روشتة - إدارة الصيدليات",
+  "short_name": "روشتة",
+  "description": "نظام إدارة الصيدليات ونقاط البيع المتكامل - روشتة",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
   "lang": "ar",
-  "dir": "ltr",
+  "dir": "rtl",
   "background_color": "#093764",
   "theme_color": "#093764",
   "icons": [
