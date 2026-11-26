@@ -1,7 +1,7 @@
 // Roshetta PWA Service Worker v5.0.0
 // Offline-First SPA Architecture with Instant Offline Re-launch and Stale-While-Revalidate
 
-const CACHE_NAME = 'roshetta-pwa-v27';
+const CACHE_NAME = 'roshetta-pwa-v28';
 
 const PRECACHE_ASSETS = [
   '/',
@@ -12,7 +12,7 @@ const PRECACHE_ASSETS = [
   '/apple-touch-icon-precomposed.png',
   '/icon-192.png',
   '/icon-512.png',
-  '/_expo/static/js/web/index-fc99bc905ade8599a08d19474f3e450b.js',
+  '/_expo/static/js/web/index-cd625d3cccddeb5292a89325ecc76ec1.js',
   '/assets/assets/bop_logo.68cf3340992fbcccd6625f2a07360437.png',
   '/assets/assets/jawwalpay_logo.f53c157ca409c201f61e4680efead13e.jpg',
   '/assets/assets/logo.8f390e1f7259bf8cd5b34a7dc1e4313b.jpg',
